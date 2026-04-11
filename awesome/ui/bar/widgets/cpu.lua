@@ -17,6 +17,9 @@ local cpu_widget = wibox.widget {
     {
         cpu_icon,
         fg = beautiful.fg_cpu,
+	align = "center",
+	valign = "center",
+	forced_width = 14,
         widget = wibox.container.background
     },
     {

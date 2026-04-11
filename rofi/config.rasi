@@ -1,81 +1,102 @@
-
-* {
-    bg:             #00000060;
-    fg-inputbar:    #b2555d;
-    fg-prompt:      #b2555d;
-    fg-entry:       #b2555d;
-    fg-selected:    #b2555d;
-    fg-border:      #b2555d;
-    fg-placeholder: #45475a;
-    fg-normal:      #45475a;
+Configuration {
+	display-drun: "Applications:";
+	display-window: "Windows:";
+	drun-display-format: "{icon} {name}";
+	font: "DejaVuSansM Nerd 10";
+	modi: "window,run,drun";
+	show-icons: true;
+	icon-theme: "Papirus";
 }
 
-configuration {
-    font:           "DejaVu Sans Mono 12";
-    show-icons:     true;
-    sidebar-mode:   false;
+@theme "/dev/null"
+
+*{
+	bg0:    #060d13aa;
+        bg1:    #b2555d;
+        bg2:    #4C566A80;
+        bg3:    #c48276;
+        fg0:    #c9c1c4;
+        fg1:    #ECEFF4;
+        fg2:    #D8DEE9;
+        fg3:    #4C566A;
+        background-color:   transparent;
+        text-color:         @fg0;
 }
 
 window {
-    transparency:       "real";
-    background-color:   @bg;
-    border:             2px;
-    border-color:       @fg-border;
-    border-radius:      12px;
-    width:              720px;
-	height:             420px;
+        location:       center;
+        width:          480;
+	border:		1px;
+        border-radius:  24px;
+	border-color:	@bg1;
+        background-color:   @bg0;
+}
+
+ mainbox {
+        padding:	12px;
 }
 
 inputbar {
-    background-color:   transparent;
-    text-color:         @fg-inputbar;
-    expand:             false;
-    children: [ prompt,textbox-prompt-colon,entry,case-indicator ];
+        background-color:   @bg1;
+        border-color:       @bg3;
+ 
+        border:         2px;
+        border-radius:  16px;
+ 
+        padding:    8px 16px;
+        spacing:    8px;
+        children:   [ prompt, entry ];
 }
 
-prompt {
-    enable:         true;
-    expand:         false;
-    text-color:     @fg-prompt;
-    padding:        5px;
+ prompt {
+        text-color: @fg2;
 }
 
 entry {
-    background-color:   @bg;
-    text-color:         @fg-entry;
-    placeholder-color:  @fg-placeholder;
-    placeholder:        "Type to filter";
-    border:             0px;
-    padding:            5px;
-    border-radius:      14px;
-    expand:             true;
-    blink:              true;
+        placeholder:        "Search";
+        placeholder-color:  @fg3;
 }
 
-element.normal.normal {
-    background-color:   transparent;
-    orientation:        vertical;
-    text-color:         @fg-normal;
-    border:             0px;
-    padding:            5px;
+message {
+        margin:             12px 0 0;
+        border-radius:      16px;
+        border-color:       @bg2;
+        background-color:   @bg2;
 }
 
-element-icon {
-    size:   28px;
+textbox {
+        padding:    8px 24px;
 }
-
-element-text {
-    margin: 0.5% 0.5% -0.5% 0.5%;
+ 
+listview {
+        background-color:   transparent;
+ 
+        margin:     12px 0 0;
+        lines:      8;
+        columns:    1;
+ 
+        fixed-height: false;
+}
+ 
+element {
+        padding:        8px 16px;
+        spacing:        8px;
+        border-radius:  16px;
+}
+ 
+element normal active {
+        text-color: @bg3;
 }
 
 element selected normal, element selected active {
-    background-color:   @bg;
-    text-color:         @fg-selected;
+        background-color:   @bg3;
 }
-
-element.alternate.normal {
-    background-color:   transparent;
-    border:             0px;
-    padding:            5px;
-    text-color:         @fg-normal;
+ 
+element-icon {
+        size:           1em;
+        vertical-align: 0.5;
+}
+ 
+element-text {
+        text-color: inherit;
 }

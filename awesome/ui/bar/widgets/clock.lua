@@ -12,6 +12,9 @@ clock_icon.text = '󱑌'
 local clock_widget = wibox.widget {
     {
         clock_icon,
+	align = "center",
+	valign = "center",
+	forced_width = 13,
         fg = beautiful.fg_clock,
         widget = wibox.container.background
     },

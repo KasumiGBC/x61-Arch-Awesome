@@ -14,6 +14,9 @@ local memory_widget = wibox.widget {
     {
         memory_icon,
         fg = beautiful.fg_ram,
+	align = "center",
+	valign = "center",
+	forced_width = 17,
         widget = wibox.container.background
     },
     {

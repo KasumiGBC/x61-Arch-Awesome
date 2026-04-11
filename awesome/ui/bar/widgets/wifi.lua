@@ -14,6 +14,9 @@ wifi_icon.font = beautiful.widget_icon
 local wifi_widget = wibox.widget {
     {
         wifi_icon,
+	align = "center",
+	valign = "center",
+	forced_width = 15,
         fg = beautiful.fg_wifi,
         widget = wibox.container.background
     },

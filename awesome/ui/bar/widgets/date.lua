@@ -13,6 +13,9 @@ date_icon.text = '󰭦'
 local date_widget = wibox.widget {
     {
         date_icon,
+	align = "center",
+	valign = "center",
+	forced_width = 12,
         fg = beautiful.fg_date,
         widget = wibox.container.background
     },

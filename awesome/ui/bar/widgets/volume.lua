@@ -17,6 +17,9 @@ local volume_widget = wibox.widget {
     {
         volume_icon,
         fg = beautiful.fg_volume,
+	align = "center",
+	valignt = "center",
+	forced_width = 12,
         widget = wibox.container.background
     },
     {

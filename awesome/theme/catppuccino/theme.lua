@@ -9,21 +9,21 @@ local themes_path         = gfs.get_themes_dir()
 
 local theme               = {}
 
-theme.widget_text         = "DejaVu Sans Mono 12"
-theme.notification_bold   = "DejaVu Sans Mono Bold 12"
-theme.notification_text   = "DejaVu Sans Mono 12"
-theme.powermenu_button    = "DejaVu Sans Mono 12"
-theme.widget_icon         = "DejaVu Sans Mono 12"
-theme.popup_icon          = "Ubuntu Nerd Font 110"
-theme.widget_icon_battery = "Ubuntu Nerd Font 12"
-theme.powermenu_icon      = "Ubuntu Nerd Font Bold 20"
-theme.powermenu_profile   = "Ubuntu Nerd Font 140"
+theme.widget_text         = "DejaVuSansM Nerd 12"
+theme.notification_bold   = "DejaVuSansM Nerd 12"
+theme.notification_text   = "DejaVuSansM Nerd 12"
+theme.powermenu_button    = "DejaVuSansM Nerd 12"
+theme.widget_icon         = "DejaVuSansM Nerd 12"
+theme.popup_icon          = "DejaVuSansM Nerd 110"
+theme.widget_icon_battery = "DejaVuSansM Nerd 12"
+theme.powermenu_icon      = "DejaVuSansM Nerd 20"
+theme.powermenu_profile   = "DejaVuSansM Nerd 140"
 
-theme.font_u              = "Ubuntu Nerd Font 12"
-theme.ubuntu_icon         = "Ubuntu Nerd Font 14"
-theme.popup_icon          = "Ubuntu Nerd Font 110"
+theme.font_u              = "DejaVuSansM Nerd 12"
+theme.ubuntu_icon         = "DejaVuSansM Nerd 14"
+theme.popup_icon          = "DejaVuSansM Nerd 110"
 
-theme.menu_font	 	  = "DejaVu Sans Mono 12"
+theme.menu_font	 	  = "DejaVuSansM Nerd 12"
 -- theme.opacity_normal	  = 0.85
 
 --borders

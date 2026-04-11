@@ -12,6 +12,9 @@ local temp_text = wibox.widget {
 -- 2. Define the icon
 local icon = wibox.widget {
     text = "",
+    align = "center",
+    valign = "center",
+    forced_width = 13,
     font = beautiful.widget_icon,
     widget = wibox.widget.textbox
 }

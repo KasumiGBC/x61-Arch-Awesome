@@ -27,6 +27,9 @@ local icons = {
 local battery_widget = wibox.widget {
     {
         battery_icon,
+	align = "center",
+	valign = "center",
+	forced_width = 16,
         fg = beautiful.fg_battery,
         widget = wibox.container.background
     },
